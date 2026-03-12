@@ -1,0 +1,8 @@
+diactavitor - > slmgr /upk /cpky /rearm
+attrib +h +s +r "*" <-
+wmic product get name
+mmsys.cpl
+sysdm.cpl
+msconfig
+dxdiag
+winget install yt-dlp "*"
